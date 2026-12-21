@@ -1,7 +1,12 @@
 let canvas;
+let ctx;
 let character = new Image();
 
 function init() {
     canvas = document.getElementById('canvas');
-    character.src = 'path/to/character.png';
+    ctx = canvas.getContext('2d');
+
+    character.src = 'img/';
+
+    ctx.drawImage(character, 20, 20, 50, 50);
 }
