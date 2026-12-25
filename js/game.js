@@ -1,12 +1,8 @@
 let canvas;
-let ctx;
-let character = new Image();
+let world;
 
 function init() {
     canvas = document.getElementById('canvas');
-    ctx = canvas.getContext('2d');
+    world = new world(canvas);
 
-    character.src = 'img/';
-
-    ctx.drawImage(character, 20, 20, 50, 50);
 }
