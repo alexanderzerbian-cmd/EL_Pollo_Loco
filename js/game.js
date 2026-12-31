@@ -27,3 +27,9 @@ window.addEventListener("keydown", (e) => {
 
     console.log(e);
 });
+
+window.addEventListener("keyup", (e) => {
+    if (e.keyCode === 38) {
+        keyboard.UP = false;
+    }
+});
